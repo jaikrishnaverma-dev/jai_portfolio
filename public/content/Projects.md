@@ -14,16 +14,16 @@ A production real-time chat platform built for privacy, speed, and everyday AI u
   - Live App [https://duo.apptiva.in]
   - GitHub [https://github.com/jaikrishnaverma-dev/duo-chat]
 
-## MCP Hub — Centralized AI Agent Gateway
-A unified Model Context Protocol (MCP) server hub powering the Apptiva ecosystem and external AI clients (Claude / ChatGPT). Enables custom agent workflows, RAG pre-prompts, task/reminder/decision tools, and low-token tool orchestration across apps.
+## MCP Hub — Centralized AI Agent & RAG Gateway
+A unified Model Context Protocol (MCP) server hub powering the Apptiva ecosystem and external AI clients (Claude / ChatGPT). Enables custom **AI agents**, modular **MCP servers & tools**, **RAG pre-prompts & context retrieval**, and low-token tool orchestration across apps.
 - ![600x200](/assets/logo512.png)
 - Tags: AI & Full-Stack
 - Badges:
+  - AI Agents [purple]
+  - MCP Servers [teal]
+  - RAG [blue]
   - TypeScript [blue]
   - Node.js [green]
-  - MCP [purple]
-  - AI Agents [purple]
-  - REST APIs [teal]
 - Buttons:
   - Live Hub [https://mcphub.apptiva.in]
 
