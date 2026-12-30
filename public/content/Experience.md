@@ -1,43 +1,39 @@
-##  CEDCOSS Technologies Lucknow
-- *Jr. Software Developer* | Jul'22 - Present
+## S&P 500 Company
+- *Software Development Engineer II (SDE-2)* | Recent – Present
+- ![logo512](/assets/logo512.png)
+- Tags: Full-Stack & AI
+- Badges:
+  - TypeScript [blue]
+  - React.js [blue]
+  - Node.js [blue]
+  - System Design [purple]
+- List Items:
+  - Designing and shipping scalable, production-grade software systems with a focus on performance, reliability, clean architecture, and developer velocity.
+  - Collaborating cross-functionally across product, design, and engineering to deliver high-impact features in fast-paced Agile environments.
+
+## CEDCOSS Technologies, Lucknow
+- *Software Developer (Frontend)* | Jul'22 – Prior
 - ![logo512](/assets/cedcoss.png)
-- Tags: Front-End Developer
+- Tags: Frontend
 - Badges:
-  - React-Js [blue]
-  - NextJs [blue]
-  - HTML [blue]
-  - CSS [blue]
+  - React.js [blue]
+  - Next.js [blue]
+  - TypeScript [blue]
+  - Redux [purple]
+  - Sass / Tailwind [teal]
 - List Items:
-  - As a Junior Software Developer at CedCoss Technologies, I excel in crafting responsive UI components using CSS preprocessors (Sass, Less, Stylus) and technologies like ReactJS, Web Components, and Typescript. My contributions have led to an impressive 50% reduction in development time through the creation of global custom UI components. 
-  - I ensure cross-browser compatibility, prioritize mobile-first responsive design, and adhere to front-end best practices. Proficient in Agile Scrum, I create accessible, localized user interfaces, delivering efficient and inclusive solutions.
+  - Built reusable global UI component libraries using React.js, Next.js, TypeScript, and Web Components — cutting feature development time by **50%**.
+  - Contributed to **FormPay** (Next.js + HubSpot payment gateway integration) and ensured cross-browser compatibility, accessibility, localization, and mobile-first performance across Agile sprints.
 
-## SWA Softech pvt.ltd. Lucknow
-- *Web Developer* | Dec'21 - Jul'22
-- ![logo512](../assets/swasoftech.png)
-- Tags: Full-Stack Developer
-- Badges:
-  - PHP [blue]
-  - MySql [blue]
-  - HTML [blue]
-  - CSS [blue]
-  - JAVASCRIPT [blue]
-  - JQUERY [blue]
-- List Items:
-  - At SWA Softech, India, I thrived as a Junior Software Developer, specializing in frontend excellence. Leveraging my expertise in JavaScript, jQuery, and AJAX, I meticulously crafted responsive web designs, ensuring optimal user interactions with data. 
-  - My frontend proficiency extended to API implementation using PHP & MySql with Apache Server, Payment Gateway integration, and building intuitive CRM and Admin Panels. Through my proficiency in frontend technologies and PHP, I orchestrated successful project completions within deadlines. With an unwavering commitment to enhancing user experiences, I consistently delivered seamless, client-centric solutions.
-
-
-## SWA Softech pvt.ltd. Lucknow
-- *Web Developer* | Dec'21 - Jul'22
-- ![logo512](../assets/swasoftech.png)
-- Tags: Front-End Developer
+## SWA Softech Pvt. Ltd., Lucknow
+- *Web Developer* | Dec'21 – Jul'22
+- ![logo512](/assets/swasoftech.png)
+- Tags: Full-Stack & AI
 - Badges:
   - PHP [blue]
-  - MySql [blue]
-  - HTML [blue]
-  - CSS [blue]
-  - JAVASCRIPT [blue]
-  - JQUERY [blue]
+  - MySQL [blue]
+  - JavaScript [blue]
+  - REST APIs [purple]
 - List Items:
-  - At SWA Softech, India, I thrived as a Junior Software Developer, specializing in frontend excellence. Leveraging my expertise in JavaScript, jQuery, and AJAX, I meticulously crafted responsive web designs, ensuring optimal user interactions with data. 
-  - My frontend proficiency extended to API implementation using PHP & MySql with Apache Server, Payment Gateway integration, and building intuitive CRM and Admin Panels. Through my proficiency in frontend technologies and PHP, I orchestrated successful project completions within deadlines. With an unwavering commitment to enhancing user experiences, I consistently delivered seamless, client-centric solutions.
+  - Engineered full-stack CRM platforms, admin panels, and REST APIs with PHP, MySQL, and Apache Server alongside payment gateway integrations.
+  - Delivered responsive, data-driven interfaces using JavaScript, jQuery, and AJAX on tight client deadlines.

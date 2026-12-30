@@ -1,3 +1,2 @@
-javascript
-html
-typescript
+AI & Full-Stack
+Frontend

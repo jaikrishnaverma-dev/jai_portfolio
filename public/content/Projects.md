@@ -1,36 +1,52 @@
+## Duo — AI-Powered Private Chat PWA
+A production real-time chat platform built for privacy, speed, and everyday AI utility. Features email-only OTP/SSO login, WebRTC voice & video calls, PIN/Face ID lock, WhatsApp-style media gallery, hands-free multi-step voice control, and inline **Google Gemini** (`@`) AI with live web/finance tools and automatic OpenRouter key-rotating fallback.
+- ![600x200](/assets/logo512.png)
+- Tags: AI & Full-Stack
+- Badges:
+  - React [blue]
+  - TypeScript [blue]
+  - Socket.IO [purple]
+  - WebRTC [teal]
+  - Node.js [green]
+  - MySQL [blue]
+  - Gemini AI [purple]
+- Buttons:
+  - Live App [https://duo.apptiva.in]
+  - GitHub [https://github.com/jaikrishnaverma-dev/duo-chat]
 
-## Memory Game
-I harnessed React's magic and the useRef hook to craft an entertaining memory game 🧠🎮. Players flip cards to unveil pairs, honing memory and focus skills while having a blast! 🃏✨ I nailed seamless card flipping using useRef. Cards shuffle every start, guaranteeing a fresh, unexpected challenge. 🎰 Logic detects matching symbols, awarding points on success, enhancing engagement. 🎯 With a scoreboard for rivalry and a timer to heat things up, the game gains intensity. The project spotlighted my React expertise and deepened my useRef prowess. Kudos to the React community, and big thanks to open-source champs and tutorials 🙌📚.
-- ![600x200](/projects/memorygame.png)
-- Tags: Category 3
+## MCP Hub — Centralized AI Agent Gateway
+A unified Model Context Protocol (MCP) server hub powering the Apptiva ecosystem and external AI clients (Claude / ChatGPT). Enables custom agent workflows, RAG pre-prompts, task/reminder/decision tools, and low-token tool orchestration across apps.
+- ![600x200](/assets/logo512.png)
+- Tags: AI & Full-Stack
 - Badges:
-  - React-js [blue]
-  - Typescript [blue]
-  - HTML [blue]
-  - CSS [blue]
+  - TypeScript [blue]
+  - Node.js [green]
+  - MCP [purple]
+  - AI Agents [purple]
+  - REST APIs [teal]
 - Buttons:
-  - Visit Project [https://memory-game-by-jai.netlify.app/]
-  
-## Google Taxonomy
-Transform the Google Taxonomy into a captivating Dynamic Drop-Down Experience in React! 🌟💡. Craft intuitive dropdown menus that dynamically adapt to user input, showcasing relevant subcategories as users type or select different categories. Empower users to effortlessly explore the taxonomy and discover the interconnectedness of knowledge. Once you've built your dynamic dropdown React app for the Google Taxonomy, share your accomplishment on LinkedIn! Highlight your problem-solving abilities, coding expertise, and dedication to delivering exceptional user experiences.
-- ![600x200](/projects/taxonomy.png)
-- Tags: Category 1
-- Badges:
-  - React-js [blue]
-  - Typescript [blue]
-  - HTML [blue]
-  - CSS [blue]
-- Buttons:
-  - Visit Project [https://jai-google-taxonomy.netlify.app/]
+  - Live Hub [https://mcphub.apptiva.in]
 
-## Blog App with (Comments and like)
-A fully responsive image gallery social media app, built from scratch in just 3 hours! 🚀📸 With seamless login, effortless pic uploads, and engaging interactions like likes and comments, this React Redux Toolkit and local storage-based semidynamic app is powered by the incredible Bootstrap framework. 💪✨ It's amazing what can be achieved with Bootstrap's responsive design and powerful components. Join me on this exciting journey of visual storytelling and community engagement!
-- ![600x200](/projects/blogapp.png)
-- Tags: Category 2
+## Spent App — Personal Finance & Ecosystem SSO
+Full-stack personal expense and budget tracker with email-OTP & centralized ecosystem authentication (SSO) connecting seamlessly with Duo and MCP Hub.
+- ![600x200](/assets/logo512.png)
+- Tags: AI & Full-Stack
 - Badges:
-  - React-js [blue]
-  - Typescript [blue]
-  - HTML [blue]
-  - CSS [blue]
+  - React [blue]
+  - Node.js [green]
+  - MySQL [blue]
+  - OAuth / SSO [purple]
 - Buttons:
-  - Visit Project [https://j-blog-like-comments.netlify.app/]
+  - Live App [https://apptiva.in]
+
+## FormPay — HubSpot Payment Integration
+Next.js integration enabling businesses to connect payment gateways directly inside HubSpot to accept, track, and manage transactions seamlessly while optimizing checkout conversion.
+- ![600x200](/assets/logo512.png)
+- Tags: Frontend
+- Badges:
+  - Next.js [blue]
+  - TypeScript [blue]
+  - HubSpot [orange]
+  - Payments [green]
+- Buttons:
+  - Visit Project [https://formpay.martechapps.com/]

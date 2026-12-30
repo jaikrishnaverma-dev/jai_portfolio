@@ -1,2 +1,2 @@
-Front-End Developer
-Full-Stack Developer
+Full-Stack & AI
+Frontend
